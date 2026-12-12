@@ -6,6 +6,7 @@ from pathlib import Path
 OUTPUT = Path("/output/entry.txt")
 TEXT = "Restart required. Your contract signing is at five. My restart picked four fifty-nine."
 # ponytail: one literal line only; the test pins the 199-char gate.
+# rev2 (spoken): keep the signing as the stake; the restart owns the minute before it.
 
 
 def popup_line() -> str:
